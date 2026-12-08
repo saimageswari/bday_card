@@ -18,3 +18,6 @@ The site also works by opening `index.html` directly in a browser. An internet c
 - **Style:** Change colors, fonts, spacing, or animations in `style.css`.
 
 The chapter dots, progress display, scroll reveals, replay button, letter envelopes, and music control are wired up in `script.js`.
+
+live and demo
+
