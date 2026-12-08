@@ -21,3 +21,4 @@ The chapter dots, progress display, scroll reveals, replay button, letter envelo
 
 live and demo
 
+https://astonishing-rabanadas-88d5c9.netlify.app
