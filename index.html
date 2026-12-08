@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111c2c">
+  <meta name="description" content="A birthday journey through our story, from best friends to forever.">
+  <title>From Best Friend to My Forever</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&family=Parisienne&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style-images.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#story">Skip to our story</a>
+  <header class="topbar" aria-label="Journey controls">
+    <a class="wordmark" href="#opening" aria-label="Back to the beginning">ours, always <span>✳</span></a>
+    <div class="top-controls">
+      <span class="chapter-count" aria-live="polite"><span id="current-chapter">01</span> <i>/</i> 09</span>
+      <button class="music-button" id="music-toggle" type="button" aria-pressed="false" aria-label="Play background music"><span class="music-icon" aria-hidden="true">♫</span><span class="music-label">Play music</span></button>
+    </div>
+  </header>
+
+  <nav class="chapter-nav" aria-label="Story chapters">
+    <div class="progress-track"><span id="progress-fill"></span></div>
+    <ol>
+      <li><a href="#opening" aria-label="Opening" aria-current="step"><span>01</span></a></li>
+      <li><a href="#school" aria-label="Our school days"><span>02</span></a></li>
+      <li><a href="#friendship" aria-label="When friendship became more"><span>03</span></a></li>
+      <li><a href="#meeting" aria-label="The day you came to me"><span>04</span></a></li>
+      <li><a href="#beach" aria-label="That evening, our beach"><span>05</span></a></li>
+      <li><a href="#walk" aria-label="The walk, hand in hand"><span>06</span></a></li>
+      <li><a href="#ride" aria-label="The ride"><span>07</span></a></li>
+      <li><a href="#letters" aria-label="Three letters"><span>08</span></a></li>
+      <li><a href="#birthday" aria-label="Birthday finale"><span>09</span></a></li>
+    </ol>
+  </nav>
+
+  <main id="story">
+    <section class="scene opening" id="opening" data-chapter="01">
+      <div class="opening-orb orb-one"></div><div class="opening-orb orb-two"></div>
+      <div class="opening-content reveal">
+        <p class="eyebrow">A little story, made just for you <span>✳</span></p>
+        <p class="script-note">to my favourite person</p>
+        <h1>From Best Friend<br><em>to My Forever</em></h1>
+        <p class="opening-question">Do you remember where our story really began?</p>
+        <a class="button button-light" href="#school">Let’s go back in time <span aria-hidden="true">→</span></a>
+        <span class="scroll-cue">TAKE YOUR TIME <span>↓</span></span>
+      </div>
+      <div class="opening-side-note">A story told from my heart <span>—</span></div>
+    </section>
+
+    <section class="scene paper-scene" id="school" data-chapter="02">
+      <div class="section-wrap school-layout">
+        <div class="chapter-heading reveal"><p class="eyebrow">Chapter one · where it began</p><p class="script-note">back when it all felt ordinary</p><h2>Our school days<br><em>— the beginning</em></h2><p class="lead">We first knew each other as schoolmates in 7th standard. We weren’t very close then; sometimes we even had our playful arguments.</p><p class="body-copy">By 12th standard, a game brought us back into each other’s orbit. Slowly, the conversations got longer, the jokes became ours, and a friendship took shape.</p><blockquote>“We didn’t know it then, but our story had already started.”</blockquote></div>
+        <div class="scrapbook reveal" aria-label="School memory scrapbook">
+          <div class="photo-card photo-card-school"><img class="school-photo" src="images/school.png" alt="A school memory from our early chapters"><span class="tape"></span><span class="photo-caption">somewhere along the way</span></div>
+          <article class="memory-note note-one"><span class="note-pin">✳</span><span class="note-label">A little memory</span><p>7th standard<br><em>our first hello</em></p></article>
+          <article class="memory-note note-two"><span class="note-label">Then, in 12th</span><p>A game, a conversation,<br>and a friendship that<br>started to feel like home.</p><span class="scribble">✎</span></article>
+          <span class="scrap-date">THE EARLY CHAPTERS</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="scene friendship-scene" id="friendship" data-chapter="03">
+      <div class="friendship-glow"></div>
+      <div class="section-wrap friendship-layout">
+        <div class="chapter-heading reveal"><p class="eyebrow">Chapter two · a softer kind of closeness</p><p class="script-note">we learned how to be there</p><h2>When friendship<br><em>became something more</em></h2><p class="lead">We became each other’s emotional support. We listened, understood, encouraged, and stood beside each other.</p><blockquote>“Some people enter our lives quietly and slowly become our safest place.”</blockquote></div>
+        <div class="timeline reveal" aria-label="How we grew closer">
+          <div class="timeline-line"></div>
+          <article class="timeline-entry"><span class="timeline-dot">01</span><div><small>WE STARTED TALKING</small><p>Conversations that made ordinary days feel a little lighter.</p></div></article>
+          <article class="timeline-entry"><span class="timeline-dot">02</span><div><small>WE SHOWED UP</small><p>Listening, understanding, and making room for each other.</p></div></article>
+          <article class="timeline-entry"><span class="timeline-dot">03</span><div><small>WE BECAME EACH OTHER’S PEOPLE</small><p>Someone to rely on, through whatever the day brought.</p></div></article>
+          <div class="timeline-footnote">a feeling that grew, one day at a time</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="scene paper-scene meeting-scene" id="meeting" data-chapter="04">
+      <div class="section-wrap meeting-layout">
+        <div class="chapter-heading reveal"><p class="eyebrow">Chapter three · the day we met</p><p class="script-note">you came all that way</p><h2>The day<br><em>you came to me</em></h2><p class="lead">You travelled around 200 km just to meet me and tell me how you felt. Our first date was at a mall: walking around, playing games, and spending a day I thought was just a friendly one.</p><p class="body-copy">When you hinted that you wanted to talk about us, I got worried. I thought I might lose you, and the thought made me sad. I didn’t know yet what your words would become for us.</p></div>
+        <div class="journey-card reveal">
+          <div class="route-art" aria-hidden="true"><div class="route-line"></div><span class="route-start">YOU</span><span class="route-end">ME</span><span class="route-star">✳</span><span class="route-distance">around<br><strong>200 km</strong></span></div>
+          <div class="mall-photo"><img class="date-photo" src="images/date.png" alt="A couple at the mall arcade after games and good vibes"></div>
+          <div class="journey-caption"><span class="eyebrow">A day I still hold close</span><p>Just a friendly date, I thought.<br><em>Then you asked to talk about us.</em></p></div>
+          <span class="journey-stamp">THE FIRST DATE</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="scene beach-scene" id="beach" data-chapter="05" aria-label="A quiet beach at twilight">
+      <div class="beach-sky"></div><div class="moon"></div><div class="starfield" aria-hidden="true"><i>·</i><i>✦</i><i>·</i><i>·</i><i>✧</i><i>·</i><i>✦</i><i>·</i><i>·</i><i>✧</i></div>
+      <div class="distant-ship" aria-hidden="true"><span></span></div><div class="ocean"><div class="wave wave-one"></div><div class="wave wave-two"></div><div class="wave wave-three"></div></div>
+      <div class="beach-shore"></div><div class="walkers far-walkers" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="couple-silhouette" aria-label="Illustration of a couple seated together, the girlfriend in a red top and sky-blue jeans, the boyfriend in black"><div class="seat-couple"><span class="person girl"><i></i><b></b></span><span class="person boy"><i></i><b></b></span></div></div>
+      <div class="beach-copy reveal"><p class="eyebrow">Chapter four · after the sun went down</p><p class="script-note">that evening, our beach</p><h2>The beginning<br><em>of us</em></h2><p>We sat together facing the sea and shared what was in our hearts. You told me people you liked often left you. I told you I liked you too, and asked you not to leave me.</p><blockquote>“I thought that day might be the day I lose my best friend. Little did I know, it would become the beginning of us.”</blockquote></div>
+      <span class="beach-caption">AFTER SUNSET · JUST THE TWO OF US</span>
+    </section>
+
+    <section class="scene walk-scene" id="walk" data-chapter="06">
+      <div class="walkway-glow"></div><div class="walkway-lights" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <div class="section-wrap walk-layout">
+        <div class="walk-illustration reveal"><img class="walk-photo" src="images/hand.png" alt="A couple holding hands while walking together"></div>
+        <div class="chapter-heading reveal"><p class="eyebrow">Chapter five · one small question</p><p class="script-note">and the sweetest answer</p><h2>The walk,<br><em>hand in hand</em></h2><p class="lead">After sharing our feelings, we walked together along the beach-side walkway, holding hands.</p><p class="body-copy">You asked whether I wanted anything. I said no.</p><blockquote>“But honestly, being beside you was already everything I wanted.”</blockquote></div>
+      </div>
+    </section>
+
+    <section class="scene ride-scene" id="ride" data-chapter="07">
+      <div class="ride-haze"></div><div class="headlight headlight-one"></div><div class="headlight headlight-two"></div>
+      <div class="section-wrap ride-layout"><div class="chapter-heading reveal"><p class="eyebrow">Chapter six · on the way</p><p class="script-note">the whole world, passing by</p><h2>The ride</h2><p class="lead">We rode together on a Pulsar through heavy traffic that day.</p><p class="body-copy">The roads were busy, but being with you made everything feel beautiful.</p><div class="ride-label"><span class="ride-icon">↗</span><span>ONE RIDE<br><strong>TOGETHER</strong></span></div></div>
+        <div class="motorcycle-card reveal"><img class="ride-photo" src="images/ride.png" alt="A couple riding together through traffic"><span class="bike-caption">A little piece of that day</span><span class="card-grain"></span></div>
+      </div>
+    </section>
+
+    <section class="scene letters-scene paper-scene" id="letters" data-chapter="08">
+      <div class="letters-header reveal"><p class="eyebrow">A few things I want you to know</p><p class="script-note">open whenever your heart needs it</p><h2>Three letters,<br><em>just for you</em></h2><p>Choose one. Take your time reading it.</p></div>
+      <div class="envelopes section-wrap">
+        <article class="letter-card reveal"><button class="envelope" type="button" aria-expanded="false" aria-controls="letter-one"><span class="envelope-flap"></span><span class="envelope-seal">✳</span><span class="envelope-label">01 · for you</span></button><h3>For Everything You Are</h3><p class="letter-hint">open this when you need a reminder</p><div class="letter-content" id="letter-one" hidden><p>My love,</p><p>I don’t think I say enough how grateful I am for the friend you were to me before anything else. You listened, understood, encouraged me, and kept showing up. Somewhere along the way, you became one of the most important people in my life—the person I can lean on and the person I want to be there for, too.</p><p>Thank you for being exactly who you are with me. I’m so glad our lives found their way this close.</p><p class="letter-signoff">With all my love,<br><em>your girl</em></p></div></article>
+        <article class="letter-card reveal"><button class="envelope" type="button" aria-expanded="false" aria-controls="letter-two"><span class="envelope-flap"></span><span class="envelope-seal">✳</span><span class="envelope-label">02 · the little things</span></button><h3>My Favourite Little Things</h3><p class="letter-hint">open this when you want to smile</p><div class="letter-content" id="letter-two" hidden><p>My favourite little things about us are the ones that might sound ordinary to anyone else: knowing each other from school, finding our way back through a game, all those conversations, our jokes, and even our little fights.</p><p>I love remembering that first mall date, when I honestly thought we were just spending time as friends. I love how happy it feels just to be beside you. These small memories have become some of my favourite things to keep.</p><p class="letter-signoff">Still smiling about us,<br><em>your girl</em></p></div></article>
+        <article class="letter-card reveal"><button class="envelope" type="button" aria-expanded="false" aria-controls="letter-three"><span class="envelope-flap"></span><span class="envelope-seal">✳</span><span class="envelope-label">03 · from my heart</span></button><h3>Things My Heart Wants to Tell You</h3><p class="letter-hint">open this when you need to feel close</p><div class="letter-content" id="letter-three" hidden><p>There was a moment when I was scared I might lose my best friend. I didn’t know that the evening we sat facing the sea would become the beginning of our love. When I told you I liked you too and asked you not to leave, I meant it with my whole heart.</p><p>I still think about that walk, holding your hand, and how you asked if I wanted anything. I said no, because being beside you was already everything I wanted. I want to keep choosing this journey with you, one chapter at a time.</p><p class="letter-signoff">Always yours,<br><em>your girl</em></p></div></article>
+      </div>
+      <p class="letter-edit-note">Your words, your story. Edit the letters in <code>index.html</code> whenever you like.</p>
+    </section>
+
+    <section class="scene birthday-scene" id="birthday" data-chapter="09">
+      <div class="birthday-glow glow-left"></div><div class="birthday-glow glow-right"></div><div class="floating-lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="birthday-content reveal"><p class="eyebrow">And our story keeps going</p><p class="script-note">to my best friend, my love</p><h2>Happy Birthday,<br><em>My Favourite Person</em> <span>♥</span></h2><div class="birthday-rule"><i>✳</i></div><p class="birthday-message">From being my best friend to becoming my favourite part of life, I’m grateful for every moment with you. This isn’t the end of our story. It’s just another beautiful chapter.</p><button class="button button-light replay-button" id="replay-button" type="button">Replay Our Journey <span aria-hidden="true">↺</span></button><p class="birthday-signoff">all my love, always</p></div>
+      <span class="final-mark">MADE WITH LOVE · FOR YOU</span>
+    </section>
+  </main>
+  <audio id="background-music" loop preload="none" src="assets/music.mp3"></audio>
+</body>
+</html>
